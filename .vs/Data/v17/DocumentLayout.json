@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Autodesk\\Downloads\\Plant3D-MongoDB-main\\Plant3D-MongoDB-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B835C68-828F-452B-A126-979D7E67EBB5}|Data\\Data.csproj|c:\\users\\autodesk\\downloads\\plant3d-mongodb-main\\plant3d-mongodb-main\\data\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5B835C68-828F-452B-A126-979D7E67EBB5}|Data\\Data.csproj|solutionrelative:data\\myform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 271,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Autodesk\\Downloads\\Plant3D-MongoDB-main\\Plant3D-MongoDB-main\\Data\\MyForm.cs",
+              "RelativeDocumentMoniker": "Data\\MyForm.cs",
+              "ToolTip": "C:\\Users\\Autodesk\\Downloads\\Plant3D-MongoDB-main\\Plant3D-MongoDB-main\\Data\\MyForm.cs [Design]",
+              "RelativeToolTip": "Data\\MyForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:54:08.408Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 129,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
